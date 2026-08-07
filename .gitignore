@@ -1,0 +1,15 @@
+# Datos y artefactos generados
+Data/
+Videos/
+resultados/
+
+# Modelos SVM entrenados (se regeneran con 2_entrenar.py)
+modelos/*.joblib
+# (el modelo YOLO de rostros yolov8n-face.pt SI se conserva)
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/

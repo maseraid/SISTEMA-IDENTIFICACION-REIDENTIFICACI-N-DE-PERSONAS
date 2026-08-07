@@ -1,0 +1,12 @@
+# Dependencias del sistema de Re-Identificacion HOG + SVM (+ YOLO para rostro)
+# Instalar con:  pip install -r requirements.txt
+opencv-python>=4.7
+numpy>=1.23
+scikit-learn>=1.2
+scikit-image>=0.20
+joblib>=1.2
+matplotlib>=3.6
+
+# Deteccion de rostros con YOLO (identificacion / camara 1)
+ultralytics>=8.0
+torch>=2.0
